@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  background-color: #eef1f6;
+  color: #3a3f4b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 3rem 1rem;
+}
+
+h1#title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #2c3040;
+  text-align: center;
+  margin-bottom: 0.4rem;
+}
+
+#description {
+  text-align: center;
+  color: #7a7f8e;
+  font-size: 0.95rem;
+  font-weight: 300;
+  margin-bottom: 2rem;
+}
+
+#survey-form {
+  background-color: #ffffff;
+  padding: 2.5rem 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #3a3f4b;
+  margin-bottom: -0.6rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #dde0e7;
+  border-radius: 8px;
+  background-color: #f8f9fb;
+  color: #3a3f4b;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #a8b0c0;
+  box-shadow: 0 0 0 3px rgba(168, 176, 192, 0.2);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #b0b5c0;
+  font-weight: 300;
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237a7f8e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  cursor: pointer;
+}
+
+fieldset {
+  border: 1px solid #eef0f4;
+  border-radius: 10px;
+  padding: 1.2rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background-color: #fafbfc;
+}
+
+legend {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3a3f4b;
+  padding: 0 0.4rem;
+}
+
+fieldset label {
+  font-weight: 400;
+  font-size: 0.88rem;
+  color: #555b68;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #8a9a7e;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid #dde0e7;
+  border-radius: 8px;
+  background-color: #f8f9fb;
+  color: #3a3f4b;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  resize: vertical;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+button#submit {
+  padding: 0.85rem 2.5rem;
+  border: none;
+  border-radius: 28px;
+  background-color: #8a9a7e;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 0.8rem;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+button#submit:hover {
+  background-color: #7a8a6e;
+  transform: translateY(-1px);
+}
+
+button#submit:active {
+  transform: translateY(0);
+}
+
+/* Divider line before submit */
+button#submit {
+  position: relative;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  #survey-form {
+    padding: 1.8rem 1.4rem 1.5rem;
+  }
+
+  h1#title {
+    font-size: 1.6rem;
+  }
+}
